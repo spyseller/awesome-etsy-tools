@@ -73,6 +73,7 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Pricing and Profitability
 
 - [SpySeller](https://spyseller.com/) — Fee and profitability calculators for Etsy sellers.
+- [Receipt Edit Sales Tax Calculator](https://receiptedit.com/sales-tax) — Free US sales-tax calculators by state, including a reverse calculator. No sign-up. US sellers only.
 
 ## Shipping Labels and Shipping Partners
 

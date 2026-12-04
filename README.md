@@ -47,6 +47,7 @@ It is intentionally curated and continuously evolving, so contributions are welc
 - [Alura](https://www.alura.io/help-center/keyword-finder) — Etsy keyword research with demand and competition data.
 - [Sale Samurai](https://salesamurai.io/) — Etsy keyword research and competition analytics.
 - [SpySeller](https://spyseller.com/) — Free Etsy SEO utilities like a title generator and autocomplete analyzer.
+- [Felt & Wood Etsy Listing Checker](https://feltandwood.com/tool) — Free browser-based check of Etsy listing titles, tags, and description openings. No account or Etsy connection required.
 
 ## Product Research and Market Intel
 

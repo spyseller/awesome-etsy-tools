@@ -73,6 +73,7 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Pricing and Profitability
 
 - [SpySeller](https://spyseller.com/) — Fee and profitability calculators for Etsy sellers.
+- [Seller Tool Shed Etsy fee calculator](https://sellertoolshed.com/etsy-fee-calculator/) — Estimates fees, payout and profit for an Etsy order using editable US rates.
 
 ## Shipping Labels and Shipping Partners
 

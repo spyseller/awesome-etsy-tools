@@ -91,3 +91,4 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Design and Images
 
 - [Etsy Image Requirements](https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop) — Official sizing and quality guidance for listing photos.
+- [Photo Tool Shed Image Cropper](https://phototoolshed.com/crop-image/) — Crop product photos to a consistent aspect ratio before uploading them to a shop.

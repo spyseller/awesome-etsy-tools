@@ -73,6 +73,7 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Pricing and Profitability
 
 - [SpySeller](https://spyseller.com/) — Fee and profitability calculators for Etsy sellers.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) — Free calculator for Etsy transaction, listing, payment processing and Offsite Ads fees, plus profit and break-even price per sale; no signup.
 
 ## Shipping Labels and Shipping Partners
 

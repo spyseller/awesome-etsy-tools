@@ -91,3 +91,6 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Design and Images
 
 - [Etsy Image Requirements](https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop) — Official sizing and quality guidance for listing photos.
+- [Etsy Listing Photo Size Checker](https://tools.truestackguide.com/etsy-listing-photo-size/) — Free interactive checker for Etsy listing image dimensions and thumbnail crop preview; no signup required.
+- [Etsy Banner Size & Resizer](https://tools.truestackguide.com/etsy-banner-size/) — Free checker and resizer for big and mini Etsy shop banners; no signup required.
+- [Product Photo Background Remover](https://tools.truestackguide.com/product-photo-background-remover/) — Free browser-based background remover for white or transparent product photos; no signup required.

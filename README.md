@@ -73,6 +73,7 @@ It is intentionally curated and continuously evolving, so contributions are welc
 ## Pricing and Profitability
 
 - [SpySeller](https://spyseller.com/) — Fee and profitability calculators for Etsy sellers.
+- [Handmade Pricing Calculator](https://zzdevi.ru/handmade-pricing/) — Free browser calculator for item cost, break-even, wholesale, and retail price, with editable US Etsy fee defaults.
 
 ## Shipping Labels and Shipping Partners
 
